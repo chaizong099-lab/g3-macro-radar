@@ -1,9 +1,9 @@
 {
-  "timestamp_cn": "2026-12-03T08:06:01.027487+08:00",
-  "li": -0.0019,
-  "ri": 0.0354,
+  "timestamp_cn": "2026-12-04T10:58:31.819158+08:00",
+  "li": -0.002,
+  "ri": 0.0355,
   "state": "S4",
-  "transition_probability": 1.53,
+  "transition_probability": 1.54,
   "portfolio": {
     "Stocks": "0%",
     "BTC": "0%",
